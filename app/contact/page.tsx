@@ -114,7 +114,10 @@ export default function ContactPage() {
                     href="tel:+923001234567"
                     className="mt-1 block font-bold text-blue-700 hover:text-blue-800"
                   >
-                    +92 300 1234567
+                    03090834647
+                    03198548165
+                    03227363212
+
                   </a>
 
                 </div>
@@ -140,7 +143,7 @@ export default function ContactPage() {
                     href="mailto:info@crystalclean.com"
                     className="mt-1 block font-bold text-blue-700 hover:text-blue-800"
                   >
-                    info@crystalclean.com
+                    infocrystalclean79@gmail.com
                   </a>
 
                 </div>
@@ -159,11 +162,11 @@ export default function ContactPage() {
                 <div>
 
                   <p className="text-sm font-semibold text-gray-500">
-                    Address
+                    Shop 27-I, Street 23, Wah Model town Phase 2 
                   </p>
 
                   <p className="mt-1 font-bold">
-                    Your City, Pakistan
+                    Wah Cantt, Pakistan
                   </p>
 
                 </div>
@@ -186,11 +189,11 @@ export default function ContactPage() {
                   </p>
 
                   <p className="mt-1 font-bold">
-                    Monday – Saturday
+                    Monday – Thursday & Saturday – Sunday
                   </p>
 
                   <p className="text-sm text-gray-500">
-                    9:00 AM – 8:00 PM
+                    8:00 AM – 7:30 PM
                   </p>
 
                 </div>
